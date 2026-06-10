@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Quote</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--  DAILY QUOTE CONTAINER   -->
+    <div class="container daily-quote-container" id="daily-quote-container">
+      <nav class="nav-btns">
+        <button class="nav-btn invisible" id="fav-quote-btn">
+          Fav. Quotes
+        </button>
+      </nav>
+      <div class="daily-content content">
+        <h2>Tip of the Day is Here!</h2>
+        <div class="white-text tooltip" id="take-note">
+          Note it down &#128221;
+          <span class="tooltiptext hide-tooltip">Noted!</span>
+        </div>
+        <p id="quote-text" class="quote-text white-text"></p>
+        <div class="author-container white-text">
+          By: <span class="author" id="author">Tim Dare</span>
+        </div>
+      </div>
+    </div>
+
+    <!--  SAVED QUOTES CONTAINER   -->
+    <div
+      class="container saved-quote-container hidden"
+      id="saved-quote-container"
+    >
+      <nav class="nav-btns">
+        <button class="nav-btn" id="prev">Prev</button>
+        <button class="nav-btn" id="goto-daily-btn">
+          Back to today's quote
+        </button>
+        <button class="nav-btn" id="next">Next</button>
+      </nav>
+      <div class="saved-content content">
+        <h2 class="hidden">Saved Quotes!</h2>
+        <p id="saved-quote-text" class="quote-text white-text">
+          If Your Eyes Are Opened, You'll See The Things Worth Seeing.
+        </p>
+        <div class="author-container white-text">
+          By: <span class="author" id="saved-author">Tim Dare</span>
+        </div>
+      </div>
+      <button class="white-text tooltip delete-quote-btn" id="delete-quote-btn">
+        Delete quote
+      </button>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
