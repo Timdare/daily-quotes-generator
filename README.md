@@ -23,6 +23,12 @@ This project fetches and displays a new quote each day, allows users to save the
 
 ---
 
+## Screenshot
+
+![Daily quotes generator screenshot](app-screenshot.png)
+
+---
+
 ## 🛠️ Built With
 
 - HTML5  
